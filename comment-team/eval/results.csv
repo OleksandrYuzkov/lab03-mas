@@ -1,0 +1,11 @@
+id,system,comments,label_issues,topics,violations,high,key_points,digest_issues,drafts,stop_reason,llm_calls,tokens,seconds
+R1,team,12,0,3,6,2,3,0,1,approved,5,7408,15.28
+R1,solo,12,0,3,3,1,3,0,1,single call,1,1785,5.92
+R2,team,12,0,2,1,1,3,0,1,approved,5,5752,10.91
+R2,solo,12,0,3,1,1,3,0,1,single call,1,1568,4.01
+R3,team,12,0,2,1,1,3,0,1,approved,5,5026,11.09
+R3,solo,12,0,3,1,1,4,0,1,single call,1,1525,3.32
+R4,team,12,0,3,0,0,3,0,1,approved,5,5962,14.49
+R4,solo,12,0,3,0,0,4,0,1,single call,1,1562,2.9
+R5,team,15,0,3,2,1,3,0,1,approved,5,7815,9.58
+R5,solo,15,0,3,2,1,3,0,1,single call,1,2028,5.72
